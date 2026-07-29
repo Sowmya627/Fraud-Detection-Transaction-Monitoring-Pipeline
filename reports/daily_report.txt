@@ -1,0 +1,10 @@
+
+==============================
+ DAILY FRAUD REPORT
+==============================
+
+Total Transactions : 283726
+Normal Transactions: 278051
+Fraud Transactions : 5675
+
+Fraud Percentage   : 2.00 %
